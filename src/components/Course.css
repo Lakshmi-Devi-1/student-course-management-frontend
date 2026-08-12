@@ -1,0 +1,43 @@
+.course {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.course h1,
+.course h2 {
+    margin-bottom: 20px;
+}
+
+.course table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.course th,
+.course td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.course th {
+    background-color:deepskyblue;
+    text-color:black;
+}
+
+.course form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.course input {
+    padding: 10px;
+}
+
+.course button {
+    padding: 10px 16px;
+    cursor: pointer;
+}

@@ -1,0 +1,43 @@
+.enrollment {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.enrollment h1,
+.enrollment h2 {
+    margin-bottom: 20px;
+}
+
+.enrollment table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.enrollment th,
+.enrollment td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.enrollment th {
+    background-color:deepskyblue;
+}
+
+.enrollment form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.enrollment input,
+.enrollment select {
+    padding: 10px;
+}
+
+.enrollment button {
+    padding: 10px 16px;
+    cursor: pointer;
+}

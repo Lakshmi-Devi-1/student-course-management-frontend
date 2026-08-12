@@ -1,0 +1,15 @@
+# React
+node_modules/
+dist/
+.env
+
+# Spring Boot
+target/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
